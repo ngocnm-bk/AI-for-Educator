@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trình Soạn Thảo Giáo Án Thông Minh</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #f0f7ff;
+            --accent-color: #ffc107;
+            --text-dark: #333;
+            --text-light: #fff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 { color: var(--primary-color); margin-bottom: 5px; }
+        h2 { color: var(--primary-color); border-left: 5px solid var(--primary-color); padding-left: 15px; }
+
+        .prompt-box {
+            background-color: #2d3436;
+            color: #dfe6e9;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 20px 0;
+        }
+
+        .example-card {
+            background-color: var(--secondary-color);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 6px solid var(--primary-color);
+            margin-top: 30px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            background: var(--primary-color);
+            color: white;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th { background-color: var(--secondary-color); }
+
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .time-node {
+            text-align: center;
+            flex: 1;
+            padding: 10px;
+            min-width: 150px;
+            margin: 5px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .node-1 { background: #ff7675; }
+        .node-2 { background: #55efc4; color: #2d3436; }
+        .node-3 { background: #a29bfe; }
+        .node-4 { background: #ffeaa7; color: #2d3436; }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1><i class="fas fa-globe"></i> TRÌNH SOẠN THẢO GIÁO ÁN THÔNG MINH</h1>
+        <p><i>Biến ý tưởng thành bài giảng sinh động chỉ trong vài giây</i></p>
+    </header>
+
+    <section>
+        <h2><i class="fas fa-terminal"></i> Mẫu Nhập Liệu (Prompt Template)</h2>
+        <p>Copy đoạn mã dưới đây và điền thông tin để bắt đầu tạo giáo án:</p>
+        <div class="prompt-box">
+            Tôi là [Vai trò]. Dựa trên thông tin sau, hãy viết một kế hoạch bài học...<br>
+            Môn học: [Nhập môn học]<br>
+            Lớp: [Nhập lớp]<br>
+            Mục tiêu học tập: [Mục tiêu 1, 2, 3]<br>
+            Thời lượng: [Thời lượng]<br>
+            Kiến thức nền: [Thông tin cơ bản]
+        </div>
+    </section>
+
+    <section class="example-card">
+        <span class="badge">Ví dụ minh họa</span>
+        <h2>Chủ đề: "Cuộc Phiêu Lưu Cùng Đơn Vị Mét"</h2>
+        
+        <table>
+            <tr><th>Vai trò</th><td>Giáo viên chủ nhiệm lớp 2</td></tr>
+            <tr><th>Môn học</th><td>Toán học</td></tr>
+            <tr><th>Mục tiêu</th><td>Nắm vững $1m = 100cm$, đo đạc thực tế, tính toán cơ bản</td></tr>
+            <tr><th>Tài liệu</th><td>Thước mét, băng giấy màu, Sticker</td></tr>
+        </table>
+
+        <h3><i class="fas fa-clock"></i> Dòng thời gian bài giảng</h3>
+        <div class="timeline">
+            <div class="time-node node-1"><strong>Khởi động</strong><br>5 phút</div>
+            <div class="time-node node-2"><strong>Khám phá</strong><br>10 phút</div>
+            <div class="time-node node-3"><strong>Thực hành</strong><br>15 phút</div>
+            <div class="time-node node-4"><strong>Vận dụng</strong><br>5 phút</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Hệ thống hỗ trợ giáo viên by NgocNM</p>
+    </footer>
+</div>
+
+</body>
+</html>
